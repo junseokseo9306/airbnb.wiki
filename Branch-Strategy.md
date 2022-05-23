@@ -11,5 +11,4 @@
 ```
 feature/Android/ui
 feature/backend/findByAll
-
 ```
