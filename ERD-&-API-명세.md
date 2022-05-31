@@ -1,5 +1,5 @@
-## ERD (0.0.1 ver)
-![image](https://user-images.githubusercontent.com/92678171/170908410-eb49b695-1f24-42e1-ad78-a68113f05007.png)
+## ERD (0.0.2 ver)
+![image](https://user-images.githubusercontent.com/46119135/171209494-09d94cce-13be-4e54-a995-13e048c9d91e.png)
 
-## API 명세 (0.0.1 ver)
+## API 명세 (0.0.2 ver)
 [바로가기](https://documenter.getpostman.com/view/8488867/UyxqCPLw)
